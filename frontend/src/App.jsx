@@ -760,6 +760,8 @@ export default function App() {
                           <input
                             className="soft-input"
                             type="number"
+                            min={-40}
+                            max={125}
                             step="0.1"
                             placeholder="Temperatura (°C)"
                             required={selectedDevice.kind === "temperature"}
@@ -774,6 +776,8 @@ export default function App() {
                           <input
                             className="soft-input"
                             type="number"
+                            min = {0}
+                            max = {100}
                             step="0.1"
                             placeholder="Wilgotność (%)"
                             required={selectedDevice.kind === "humidity"}
